@@ -1,0 +1,8 @@
+{
+  "name": "hn-briefing",
+  "version": "1.0.0",
+  "description": "HN Algolia briefing service",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "engines": { "node": ">=18" }
+}
